@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI Precision Audit"
+  short_description: "Stable UI audit with structured node compare, node-level spotlight grouping, fixed five-file outputs, and ignore rules."
+  default_prompt: "Use $ui-precision-audit to compare a Figma design baseline or exported design screenshot against an implementation screenshot, prefer structured node snapshots for size/spacing/radius checks, group user-visible results at the node level, ignore system chrome, and generate the fixed five deliverables including the compare HTML board."

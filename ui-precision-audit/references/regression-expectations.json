@@ -1,0 +1,30 @@
+{
+  "standard": {
+    "spotlight_count": 4,
+    "spotlight_titles": [
+      "步行卡片存在多项偏差",
+      "驾车卡片存在多项偏差",
+      "景区内描述存在多项偏差",
+      "同组间距不一致"
+    ]
+  },
+  "native": {
+    "spotlight_count": 2,
+    "spotlight_titles": [
+      "步行卡片存在多项偏差",
+      "同组间距不一致"
+    ],
+    "required_warning": "当前按焦点模块 `步行卡片` 进行局部审计。"
+  },
+  "screenshot": {
+    "spotlight_count": 5,
+    "spotlight_titles": [
+      "步行卡片存在多项偏差",
+      "驾车卡片存在多项偏差",
+      "顶部说明文案存在多项偏差",
+      "景区内卡片存在多项偏差",
+      "底部按钮组存在多项偏差"
+    ],
+    "required_runner_warning": "OCR 已启用：当前截图清晰且双侧结构接近，启用行级样式比对。"
+  }
+}
